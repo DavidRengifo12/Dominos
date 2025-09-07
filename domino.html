@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/dominos.css">
+    <title>Dominos</title>
+</head>
+<body class="img-fondo">
+    <h1 class="title">Controla el efecto dominó con códigos binarios</h1>
+
+    <div class="input-section">
+        <input type="number" class="number-input" id="numberInput" value="1" min="0" max="255">
+        <button class="activate-btn" id="activateBtn">
+            ACTIVAR DOMINÓ
+        </button>
+    </div>
+
+    <div class="codes-section">
+        <div class="codes-title">
+            CÓDIGOS BINARIOS:
+        </div>
+        <div class="code-line">
+             0001 = Dominó lento + sonido suave (♪ Do)
+        </div>
+        <div class="code-line">
+             0010 = Dominó rápido + sonido fuerte (♪ Re)
+        </div>
+        <div class="code-line">
+             0100 = Dominó con pausa + sonido musical (♪ Mi)
+        </div>
+        <div class="code-line">
+             1000 = Dominó doble vuelta + sonido especial (♪ Fa)
+        </div>
+        <div class="code-line">
+             1111 = ¡Dominó con fuegos artificiales sonoros! (🎵 Acorde)
+        </div>
+    </div>
+
+    <div class="conversion-display" id="conversionDisplay">
+        <div class="step" id="step1">Número decimal ingresado: <span id="decimalNum">1</span></div>
+        <div class="step" id="step2">Conversión a binario: <span id="binaryProcess"></span></div>
+        <div class="step" id="step3">Resultado binario: <span id="binaryResult"></span></div>
+    </div>
+
+    <div class="binary-result" id="resultDisplay">
+        Ingresa un número y presiona ACTIVAR DOMINÓ
+    </div>
+
+    <div class="domino-container" id="dominoContainer">
+        <!-- Las fichas de dominó se generarán aquí -->
+    </div>
+
+    <script src="JS/domino.js"></script>
+</body>
+</html>
